@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Çöpten Saraya – İndir</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#fff7ed;color:#1f2937;line-height:1.5}
+.top{background:linear-gradient(120deg,#f97316,#ec4899 60%,#8b5cf6);color:#fff;padding:36px 20px 44px;text-align:center}
+.top h1{margin:0 0 6px;font-size:2rem;letter-spacing:.3px}
+.top p{margin:0;opacity:.95}
+main{max-width:560px;margin:-24px auto 40px;padding:0 16px}
+.card{background:#fff;border-radius:18px;padding:20px;box-shadow:0 6px 24px rgba(124,45,18,.12);margin-bottom:16px}
+.ver{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.ver b{font-size:1.35rem}
+.ver span{color:#6b7280;font-size:.92rem}
+button{width:100%;margin-top:14px;padding:16px;border:0;border-radius:14px;background:#16a34a;color:#fff;font-size:1.15rem;font-weight:800;cursor:pointer}
+button:disabled{background:#9ca3af;cursor:default}
+.bar{height:12px;background:#e5e7eb;border-radius:99px;overflow:hidden;margin-top:14px;display:none}
+.bar i{display:block;height:100%;width:0;background:#16a34a;transition:width .2s}
+#dur{margin:10px 0 0;font-size:.95rem;color:#374151;min-height:1.4em}
+h2{font-size:1.05rem;margin:0 0 8px}
+ul,ol{margin:0;padding-left:20px}
+li{margin:4px 0}
+.small{color:#6b7280;font-size:.88rem}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="top"><h1>🏚️ Çöpten Saraya 🏰</h1><p>Çöp topla, evini kur, saraya çevir. Android oyunu.</p></div>
+<main>
+ <div class="card">
+  <div class="ver"><b id="v">Son sürüm</b><span id="b"></span></div>
+  <button id="indir" disabled>Yükleniyor…</button>
+  <div class="bar" id="bar"><i id="dol"></i></div>
+  <p id="dur"></p>
+ </div>
+ <div class="card"><h2>Bu sürümde</h2><ul id="not"><li class="small">…</li></ul></div>
+ <div class="card"><h2>Nasıl kurulur?</h2>
+  <ol>
+   <li>Yeşil tuşa bas, indirme bitene kadar bu sayfayı kapatma.</li>
+   <li>İnen <b>.apk</b> dosyasına dokun.</li>
+   <li>Telefon “bilinmeyen kaynak” diye sorarsa tarayıcına izin ver, sonra <b>Yükle</b>’ye bas.</li>
+  </ol>
+  <p class="small">Yalnızca Android telefonlarda çalışır. Oyun resmî mağazada değildir; dosya bu sayfadan doğrudan iner.</p>
+ </div>
+</main>
+<script>
+(async()=>{
+ const $=i=>document.getElementById(i),btn=$('indir'),dur=$('dur');
+ let S;try{S=await (await fetch('surum.json?'+Date.now())).json()}catch(e){btn.textContent='Sürüm bilgisi alınamadı';dur.textContent='Sayfayı yenileyip tekrar dene.';return}
+ const mb=n=>(n/1048576).toFixed(0)+' MB';
+ $('v').textContent='Sürüm '+S.surum;$('b').textContent=mb(S.boyut)+' · '+S.tarih;
+ const ul=$('not');ul.textContent='';(S.notlar||[]).forEach(t=>{const li=document.createElement('li');li.textContent=t;ul.appendChild(li)});
+ btn.disabled=false;btn.textContent='⬇ APK’yı indir ('+mb(S.boyut)+')';
+ let url=null;
+ const ver=()=>{const a=document.createElement('a');a.href=url;a.download=S.dosya;document.body.appendChild(a);a.click();a.remove()};
+ btn.onclick=async()=>{
+  if(url){ver();return}
+  btn.disabled=true;$('bar').style.display='block';let got=0;const parts=[];
+  try{
+   for(const p of S.parcalar){const r=await fetch(p+'?v='+S.surum);if(!r.ok)throw new Error(r.status);
+    if(r.body&&r.body.getReader){const rd=r.body.getReader();for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;const pc=Math.min(100,got/S.boyut*100);$('dol').style.width=pc+'%';btn.textContent='İndiriliyor… %'+pc.toFixed(0);dur.textContent=mb(got)+' / '+mb(S.boyut)}}
+    else{const b=await r.arrayBuffer();parts.push(b);got+=b.byteLength;$('dol').style.width=(got/S.boyut*100)+'%'}}
+   if(got!==S.boyut)throw new Error('boyut');
+   url=URL.createObjectURL(new Blob(parts,{type:'application/vnd.android.package-archive'}));
+   ver();btn.disabled=false;btn.textContent='✅ İndi · tekrar kaydet';dur.textContent='Dosya indirilenler klasöründe: '+S.dosya;
+  }catch(e){btn.disabled=false;btn.textContent='⬇ Tekrar dene';dur.textContent='İndirme yarıda kaldı. İnternetini kontrol edip tekrar dene.'}
+ };
+})();
+</script>
+</body>
+</html>
