@@ -1,1 +1,19 @@
-{"surum": "16.6", "dosya": "Copten-Saraya-16.6.apk", "boyut": 148082969, "parcalar": ["apk/copten.part0", "apk/copten.part1", "apk/copten.part2", "apk/copten.part3"], "tarih": "17 Aralık 2026", "notlar": ["Gökyüzünde güneş, ay ve yıldızlar artık belirgin görünüyor", "Gece gökyüzü: aydınlık çıkan gök yerine koyu gece göğü", "Yolda ve kavşaklarda çimen çıkmıyor", "Kıyı korkuluğunun yanında karakter zeminin altına gömülmüyor"]}
+{
+ "surum": "16.7",
+ "dosya": "Copten-Saraya-16.7.apk",
+ "boyut": 148345113,
+ "parcalar": [
+  "copten.part0",
+  "copten.part1",
+  "copten.part2",
+  "copten.part3"
+ ],
+ "tarih": "2026-12-18",
+ "notlar": [
+  "Motosiklette sürücü oturur, gidonu tutar, ayakları basamakta",
+  "Ön tekerlekler ve gidon dönüş yönüne kıvrılır; motosiklet viraja yatar",
+  "İç görünümde eller direksiyonu çevirir, vites değişince sağ el vitese gider",
+  "Araç tekerlekleri asfaltın üstünde durur",
+  "Trafik şeritleri kaldırımdan uzaklaştırıldı"
+ ]
+}
