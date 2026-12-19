@@ -1,7 +1,7 @@
 {
- "surum": "19.5",
- "dosya": "Copten-Saraya-19.5.apk",
- "boyut": 210805660,
+ "surum": "19.6",
+ "dosya": "Copten-Saraya-19.6.apk",
+ "boyut": 210875292,
  "parcalar": [
   "apk/copten.part0",
   "apk/copten.part1",
@@ -11,5 +11,5 @@
   "apk/copten.part5"
  ],
  "tarih": "19 Aralık 2026",
- "notlar": "Yollar baştan: düz kavşaklar, büyük döner kavşaklar, 3+3 dubalı sahil yolu, yeni ışıklar; bitişik nizam dükkânlı apartmanlar, gökdelen adaları; KoyuTepe ormanları ve çayırı; haritada bölge isimleri."
+ "notlar": "Tek kalıp yaya geçitleri, kare kavşaklar, palmiyeli dar refüj, kaldırımda durak ve ışıklar, otoparklar, sokak çöp konteynerleri, yol kenarında sık orman, yayla zemini."
 }
