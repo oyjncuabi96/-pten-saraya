@@ -1,6 +1,6 @@
 {
- "surum": "18.5",
- "dosya": "Copten-Saraya-18.5.apk",
+ "surum": "18.6",
+ "dosya": "Copten-Saraya-18.6.apk",
  "boyut": 201006497,
  "parcalar": [
   "apk/copten.part0",
@@ -11,5 +11,5 @@
   "apk/copten.part5"
  ],
  "tarih": "19 Aralık 2026",
- "notlar": "Oto galerilerin önünde 10 araçlık satış alanı: tek sıra, 5+5, ortada boşluk; dükkânla araçlar arasında yürüme yolu."
+ "notlar": "Galeri düzeltmeleri: duvarlardan geçilmiyor, iki araba grubunun arasından kapıya yürünebiliyor, satış alanı arabaları daha sağlam yükleniyor."
 }
