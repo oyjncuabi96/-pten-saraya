@@ -1,7 +1,7 @@
 {
- "surum": "18.4",
- "dosya": "Copten-Saraya-18.4.apk",
- "boyut": 201002401,
+ "surum": "18.5",
+ "dosya": "Copten-Saraya-18.5.apk",
+ "boyut": 201006497,
  "parcalar": [
   "apk/copten.part0",
   "apk/copten.part1",
@@ -11,5 +11,5 @@
   "apk/copten.part5"
  ],
  "tarih": "19 Aralık 2026",
- "notlar": "Oto galeriler yeni geniş salon modeliyle yenilendi: podyumlarda satılık motosikletler, satış ofisinde görevli."
+ "notlar": "Oto galerilerin önünde 10 araçlık satış alanı: tek sıra, 5+5, ortada boşluk; dükkânla araçlar arasında yürüme yolu."
 }
