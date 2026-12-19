@@ -1,1 +1,15 @@
-{"surum": "18.3", "dosya": "Copten-Saraya-18.3.apk", "boyut": 200719700, "parcalar": ["apk/copten.part0", "apk/copten.part1", "apk/copten.part2", "apk/copten.part3", "apk/copten.part4", "apk/copten.part5"], "tarih": "19 Aralık 2026", "notlar": ["Yeni dükkânlar: 3 fırın (Başak, Saray, Bereket), 3 dönerci (Uğur, Lezzet, Usta), 3 kafe (Mavi, Martı, Liman); içlerine girilebiliyor, kasada satıcı var", "Yeni yiyecekler: sıcak somun, poğaça, açma, ekmek arası ve porsiyon döner, kıymalı pide, çay, Türk kahvesi, kaşarlı tost, salep", "504 yeni diyalog (toplam 758); dönemin gerçek olayları, maçları, dizileri ve adanın hikâyesi (mayınlar, istimlak, askeri üs söylentileri) tarihine göre konuşuluyor", "Sohbetler artık farklı açılışlarla başlıyor: günaydın, iyi akşamlar, naber, burada ne işin var, ooo kimleri görüyorum…", "Trafikteki arabalarda artık şoför var, elleri direksiyonda; bazı arabalarda ön ve arka koltukta yolcular da var", "254 farklı diyalog (187 yetişkin, 67 öğrenci): mevsime, havaya, saate, hafta içi/sonuna ve özel günlere (yılbaşı, ramazan, bayram, karne, 23 Nisan, 29 Ekim, maaş günü) göre seçiliyor; duyduğun diyaloglar kayıtta tutuluyor, hepsini duymadan hiçbiri tekrar etmiyor"]}
+{
+ "surum": "18.4",
+ "dosya": "Copten-Saraya-18.4.apk",
+ "boyut": 201002401,
+ "parcalar": [
+  "apk/copten.part0",
+  "apk/copten.part1",
+  "apk/copten.part2",
+  "apk/copten.part3",
+  "apk/copten.part4",
+  "apk/copten.part5"
+ ],
+ "tarih": "19 Aralık 2026",
+ "notlar": "Oto galeriler yeni geniş salon modeliyle yenilendi: podyumlarda satılık motosikletler, satış ofisinde görevli."
+}
