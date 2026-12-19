@@ -1,7 +1,7 @@
 {
- "surum": "19.2",
- "dosya": "Copten-Saraya-19.2.apk",
- "boyut": 203604124,
+ "surum": "19.3",
+ "dosya": "Copten-Saraya-19.3.apk",
+ "boyut": 209887851,
  "parcalar": [
   "apk/copten.part0",
   "apk/copten.part1",
@@ -11,5 +11,5 @@
   "apk/copten.part5"
  ],
  "tarih": "19 Aralık 2026",
- "notlar": "Eski kıyıdaki dolgu semti yeni arazinin altında kalmıyor."
+ "notlar": "Şehir baştan kuruldu: 5 mahalle, köyler, dağ yolu, sanayi bölgesi, yeni dolmuş ve trafik rotaları."
 }
