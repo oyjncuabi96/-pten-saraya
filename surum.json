@@ -1,7 +1,7 @@
 {
- "surum": "18.6",
- "dosya": "Copten-Saraya-18.6.apk",
- "boyut": 201006497,
+ "surum": "18.7",
+ "dosya": "Copten-Saraya-18.7.apk",
+ "boyut": 202366668,
  "parcalar": [
   "apk/copten.part0",
   "apk/copten.part1",
@@ -11,5 +11,5 @@
   "apk/copten.part5"
  ],
  "tarih": "19 Aralık 2026",
- "notlar": "Galeri düzeltmeleri: duvarlardan geçilmiyor, iki araba grubunun arasından kapıya yürünebiliyor, satış alanı arabaları daha sağlam yükleniyor."
+ "notlar": "Ada güneye doğru büyüdü: ormanlı dağ, zirveye çıkan toprak yollar, göl ve sahil yolu."
 }
