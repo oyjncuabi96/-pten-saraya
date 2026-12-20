@@ -1,7 +1,7 @@
 {
- "surum": "20.0",
- "dosya": "Copten-Saraya-20.0.apk",
- "boyut": 214386520,
+ "surum": "20.1",
+ "dosya": "Copten-Saraya-20.1.apk",
+ "boyut": 214198104,
  "parcalar": [
   "apk/copten.part0",
   "apk/copten.part1",
@@ -11,5 +11,5 @@
   "apk/copten.part5"
  ],
  "tarih": "19 Aralık 2026",
- "notlar": "Daha net görüntü; ada yükleme ekranında önceden hazırlanıyor."
+ "notlar": "Yeni dağ yolu, Karadeniz tipi dağınık köyler, yaya geçidi düzeni, uzak ağaç düzeltmeleri."
 }
