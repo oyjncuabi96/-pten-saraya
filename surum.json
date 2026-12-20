@@ -1,6 +1,6 @@
 {
- "surum": "19.9",
- "dosya": "Copten-Saraya-19.9.apk",
+ "surum": "20.0",
+ "dosya": "Copten-Saraya-20.0.apk",
  "boyut": 214386520,
  "parcalar": [
   "apk/copten.part0",
@@ -11,5 +11,5 @@
   "apk/copten.part5"
  ],
  "tarih": "19 Aralık 2026",
- "notlar": "Yaz aylarında yağmur ve fırtına çok daha seyrek."
+ "notlar": "Daha net görüntü; ada yükleme ekranında önceden hazırlanıyor."
 }
