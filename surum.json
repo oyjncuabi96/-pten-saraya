@@ -1,6 +1,6 @@
 {
- "surum": "21.0",
- "dosya": "Copten-Saraya-21.0.apk",
+ "surum": "21.1",
+ "dosya": "Copten-Saraya-21.1.apk",
  "boyut": 214251352,
  "parcalar": [
   "apk/copten.part0",
@@ -11,5 +11,5 @@
   "apk/copten.part5"
  ],
  "tarih": "19 Aralık 2026",
- "notlar": "Yeni harita (kaydır/yakınlaştır, sokak adları, seyahati atla), yeni mahalle adları, dairesel hızlı menü."
+ "notlar": "Dükkânlar gerçek boyutunda, uyku penceresi düzeltmeleri, menüde seçilen dilimin adı ortada."
 }
