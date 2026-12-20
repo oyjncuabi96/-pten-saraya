@@ -1,7 +1,7 @@
 {
- "surum": "20.4",
- "dosya": "Copten-Saraya-20.4.apk",
- "boyut": 214226776,
+ "surum": "21.0",
+ "dosya": "Copten-Saraya-21.0.apk",
+ "boyut": 214251352,
  "parcalar": [
   "apk/copten.part0",
   "apk/copten.part1",
@@ -11,5 +11,5 @@
   "apk/copten.part5"
  ],
  "tarih": "19 Aralık 2026",
- "notlar": "Orman yolu kavşaklarındaki bej levhalar kaldırıldı, yokuştaki yaya geçitleri, önbellek düzeltmesi."
+ "notlar": "Yeni harita (kaydır/yakınlaştır, sokak adları, seyahati atla), yeni mahalle adları, dairesel hızlı menü."
 }
