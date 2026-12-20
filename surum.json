@@ -1,7 +1,7 @@
 {
- "surum": "19.7",
- "dosya": "Copten-Saraya-19.7.apk",
- "boyut": 210953419,
+ "surum": "19.8",
+ "dosya": "Copten-Saraya-19.8.apk",
+ "boyut": 214386520,
  "parcalar": [
   "apk/copten.part0",
   "apk/copten.part1",
@@ -11,5 +11,5 @@
   "apk/copten.part5"
  ],
  "tarih": "19 Aralık 2026",
- "notlar": "Yol Atölyesi 14 dokuları; yollar enine düz, boyuna doğrusal eğimli; kavşaklar düz; sahil yolunda çizilmiş şerit çizgileri."
+ "notlar": "Araçlar yol yüzeyine oturuyor; Karadeniz ormanı (doğu ladini, göknar, kayın); orman içinden toprak patikalar."
 }
