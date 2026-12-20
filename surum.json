@@ -1,6 +1,6 @@
 {
- "surum": "20.2",
- "dosya": "Copten-Saraya-20.2.apk",
+ "surum": "20.3",
+ "dosya": "Copten-Saraya-20.3.apk",
  "boyut": 214226776,
  "parcalar": [
   "apk/copten.part0",
@@ -11,5 +11,5 @@
   "apk/copten.part5"
  ],
  "tarih": "19 Aralık 2026",
- "notlar": "Zemine gömülme düzeltildi, kaldırım önbelleği (hızlı açılış), ağaç görünümü, harita etiketleri."
+ "notlar": "Ters ve mavi görünen ağaçlar düzeltildi, opak ekran, yaya geçidi düzeltmesi, kayıt taşıma."
 }
